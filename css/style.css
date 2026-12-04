@@ -49,7 +49,7 @@ body {
 
 .social-links {
     display: flex;
-    gap: 18px;
+    gap: 10px;
 }
 
 .social-links a {
@@ -1058,4 +1058,209 @@ main.main > .menu-placeholder {
 #industries-menu,
 #departments-menu {
     scroll-margin-top: 20px;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.social-links a {
+    font-size: 22px;
+    margin: 0;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+/* WhatsApp */
+.social-links a[title="WhatsApp"] {
+    color: #25D366;
+}
+
+/* YouTube */
+.social-links a[title="YouTube"] {
+    color: #FF0000;
+}
+
+/* LinkedIn */
+.social-links a[title="LinkedIn"] {
+    color: #0A66C2;
+}
+
+/* Instagram */
+.social-links a[title="Instagram"] {
+    color: #E4405F;
+}
+
+/* Facebook */
+.social-links a[title="Facebook"] {
+    color: #1877F2;
+}
+
+
+/* Hover Effect */
+.social-links a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   22. MOBILE SIDEBAR TOGGLE
+========================================= */
+
+/* Hide mobile menu button on desktop */
+
+.sidebar-toggle {
+    display: none;
+}
+
+/* Sidebar overlay hidden by default */
+
+.sidebar-overlay {
+    display: none;
+}
+
+
+/* =========================================
+   MOBILE SIDEBAR
+========================================= */
+
+@media (max-width: 700px) {
+
+    /* Header */
+
+    .header {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Hamburger button */
+
+    .sidebar-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 42px;
+        height: 42px;
+
+        background: #10243E;
+        color: #FFFFFF;
+
+        border: none;
+        border-radius: 7px;
+
+        font-size: 20px;
+        cursor: pointer;
+
+        flex-shrink: 0;
+    }
+
+    .sidebar-toggle:hover {
+        background: #2563EB;
+    }
+
+    /* Keep social icons at the right */
+
+    .social-links {
+        margin-left: auto;
+    }
+
+    /* Sidebar initially hidden */
+
+    .sidebar {
+        position: fixed;
+
+        top: 0;
+        left: 0;
+        bottom: 0;
+
+        width: 280px;
+        min-width: 280px;
+
+        height: 100vh;
+        height: 100dvh;
+
+        overflow-y: auto;
+
+        z-index: 1001;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        box-shadow: 5px 0 20px rgba(0,0,0,0.15);
+    }
+
+    /* Sidebar open */
+
+    body.sidebar-open .sidebar {
+        transform: translateX(0);
+    }
+
+    /* Background overlay */
+
+    .sidebar-overlay {
+        display: block;
+
+        position: fixed;
+        inset: 0;
+
+        background: rgba(0,0,0,0.45);
+
+        opacity: 0;
+        visibility: hidden;
+
+        z-index: 1000;
+
+        transition: opacity 0.3s ease,
+                    visibility 0.3s ease;
+    }
+
+    body.sidebar-open .sidebar-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Prevent background scrolling */
+
+    body.sidebar-open {
+        overflow: hidden;
+    }
+
+    /* Main content */
+
+    .container {
+        flex-direction: column;
+    }
+
+    .main {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+/* =========================================
+   SIDEBAR SECTION HEADINGS - BRIGHTER
+========================================= */
+
+.sidebar h3 {
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 22px 0 9px;
+    padding-left: 9px;
+    border-left: 3px solid #38BDF8;
+}
+
+/* Sidebar links remain white */
+
+.sidebar a {
+    color: #FFFFFF;
+}
+
+/* Heading hover effect */
+
+.sidebar h3:hover {
+    color: #7DD3FC;
 }

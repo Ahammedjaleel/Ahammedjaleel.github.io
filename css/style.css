@@ -1,216 +1,230 @@
+
+/* =========================================
+   AUTOMATION HUB - FINAL STYLE.CSS
+========================================= */
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
 * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #F4F7FB;
-            color: #172B4D;
-        }
-
-        /* HEADER */
-
-        .header {
-            background: #FFFFFF;
-            padding: 15px 25px;
-            border-bottom: 1px solid #E2E8F0;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .header h2 {
-            color: #10243E;
-            font-size: 22px;
-        }
-
-        .header p {
-            color: #64748B;
-            font-size: 13px;
-            margin-top: 4px;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 18px;
-        }
-
-        .social-links a {
-            color: #52606D;
-            font-size: 21px;
-            text-decoration: none;
-            transition: 0.2s;
-        }
-
-        .social-links a:hover {
-            color: #2563EB;
-            transform: translateY(-3px);
-        }
-
-        /* MAIN LAYOUT */
-
-        .container {
-            display: flex;
-            min-height: calc(100vh - 70px);
-        }
-
-        /* SIDEBAR */
-
-        .sidebar {
-            width: 235px;
-            min-width: 235px;
-            background: #10243E;
-            color: white;
-            padding: 15px;
-        }
-
-        .sidebar h3 {
-            font-size: 11px;
-            color: #94A3B8;
-            margin: 18px 0 7px;
-            letter-spacing: 0.7px;
-        }
-
-        .sidebar a {
-            display: block;
-            color: #FFFFFF;
-            text-decoration: none;
-            padding: 7px 10px;
-            border-radius: 5px;
-            margin-bottom: 2px;
-            font-size: 13px;
-            line-height: 1.3;
-        }
-
-        .sidebar a:hover {
-            background: #233F60;
-        }
-
-        .sidebar a.active {
-            background: #2563EB;
-        }
-
-        /* MAIN CONTENT */
-
-        .main {
-            flex: 1;
-            padding: 35px;
-            min-width: 0;
-        }
-
-        /* HERO SECTION */
-
-        .hero {
-            background: #FFFFFF;
-            padding: 35px;
-            border-radius: 12px;
-            border: 1px solid #E2E8F0;
-            margin-bottom: 30px;
-        }
-
-        .hero h1 {
-            font-size: 30px;
-            margin-bottom: 12px;
-            color: #10243E;
-        }
-
-        .hero p {
-            color: #64748B;
-            line-height: 1.7;
-            max-width: 700px;
-        }
-
-        .hero button {
-            background: #2563EB;
-            color: white;
-            border: none;
-            padding: 12px 22px;
-            border-radius: 6px;
-            margin-top: 20px;
-            cursor: pointer;
-        }
-
-        .hero button:hover {
-            background: #1D4ED8;
-        }
-
-        /* SOLUTION CARDS */
-
-        .section-title {
-            margin-bottom: 18px;
-            color: #10243E;
-            font-size: 21px;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .card {
-            background: #FFFFFF;
-            padding: 23px;
-            border: 1px solid #E2E8F0;
-            border-radius: 10px;
-            transition: 0.2s;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
-        }
-
-        .card i {
-            font-size: 27px;
-            color: #2563EB;
-            margin-bottom: 15px;
-        }
-
-        .card h3 {
-            margin-bottom: 10px;
-            font-size: 17px;
-        }
-
-        .card p {
-            color: #64748B;
-            font-size: 13px;
-            line-height: 1.6;
-        }
-
-/* HOMEPAGE IMPROVEMENTS */
-
-.hero {
-    background: linear-gradient(120deg, #10243E, #1E4775);
-    color: white;
-    padding: 42px;
-    border-radius: 12px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.hero h1 {
-    color: white;
-    font-size: 34px;
-    margin-top: 15px;
+html {
+    scroll-behavior: smooth;
 }
 
-.hero p {
-    color: #D7E2F0;
+body {
+    font-family: Arial, sans-serif;
+    background: #F4F7FB;
+    color: #172B4D;
 }
 
-.hero-tag,
-.featured-label {
-    color: #93C5FD;
+/* =========================================
+   2. HEADER
+========================================= */
+
+.header {
+    background: #FFFFFF;
+    padding: 15px 25px;
+    border-bottom: 1px solid #E2E8F0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    color: #10243E;
+    font-size: 22px;
+}
+
+.header p {
+    color: #64748B;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+}
+
+.social-links a {
+    color: #52606D;
+    font-size: 21px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.social-links a:hover {
+    color: #2563EB;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   3. MAIN LAYOUT
+========================================= */
+
+.container {
+    display: flex;
+    min-height: calc(100vh - 70px);
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+/* =========================================
+   4. SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 235px;
+    min-width: 235px;
+    flex-shrink: 0;
+    background: #10243E;
+    color: #FFFFFF;
+    padding: 15px;
+}
+
+.sidebar h3 {
     font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
+    color: #94A3B8;
+    margin: 18px 0 7px;
+    letter-spacing: 0.7px;
 }
 
-.hero button {
+.sidebar a {
+    display: block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    margin-bottom: 2px;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.sidebar a:hover {
+    background: #233F60;
+}
+
+.sidebar a.active {
     background: #2563EB;
 }
+
+.sidebar .menu-hidden {
+    display: none !important;
+}
+
+/* =========================================
+   5. HOMEPAGE HERO
+========================================= */
+
+.main .hero {
+    background: linear-gradient(
+        125deg,
+        #10243E 0%,
+        #164E78 60%,
+        #087E91 100%
+    );
+
+    color: #FFFFFF;
+    padding: 65px 55px;
+    border-radius: 16px;
+    min-height: 350px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(16,36,62,0.15);
+}
+
+.main .hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 45px solid rgba(255,255,255,0.07);
+    border-radius: 50%;
+    right: -75px;
+    top: -75px;
+    pointer-events: none;
+}
+
+.main .hero .category-label {
+    display: inline-block;
+    color: #7DE0E8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.main .hero h1 {
+    color: #FFFFFF;
+    font-size: 43px;
+    line-height: 1.2;
+    max-width: 750px;
+    margin: 12px 0 20px;
+}
+
+.main .hero p {
+    color: #DCEAF4;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.main .hero button {
+    background: #FFFFFF;
+    color: #123B59;
+    border: none;
+    font-weight: 700;
+    padding: 14px 23px;
+    border-radius: 7px;
+    margin: 18px 10px 0 0;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: 0.3s;
+}
+
+.main .hero button:hover {
+    background: #DDF5FA;
+    transform: translateY(-3px);
+}
+
+.main .hero > .contact-button {
+    display: inline-block;
+    background: #20A875;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 18px;
+    position: relative;
+    z-index: 2;
+    transition: 0.3s;
+}
+
+.main .hero > .contact-button:hover {
+    background: #16865D;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   6. HOMEPAGE SECTIONS
+========================================= */
 
 .featured-section,
 .popular-section,
@@ -219,10 +233,54 @@
     margin-bottom: 35px;
 }
 
+.section-title {
+    margin-bottom: 18px;
+    color: #10243E;
+    font-size: 21px;
+}
+
+.section-title i {
+    color: #2563EB;
+    margin-right: 7px;
+}
+
+.section-description {
+    color: #64748B;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.main .home-section {
+    background: #FFFFFF;
+    padding: 32px;
+    border: 1px solid #E5EBF1;
+    border-radius: 13px;
+    margin-bottom: 25px;
+}
+
+.main .home-section h2 {
+    color: #102A43;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.main .home-section > p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 900px;
+    margin-bottom: 13px;
+}
+
+/* =========================================
+   7. FEATURED VIDEO CARD
+========================================= */
+
 .featured-card {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
-    background: white;
+    background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 12px;
     overflow: hidden;
@@ -238,166 +296,19 @@
     font-size: 24px;
 }
 
-.featured-info p,
-.section-description {
+.featured-info p {
     color: #64748B;
     line-height: 1.7;
     font-size: 14px;
     margin-bottom: 15px;
 }
 
-.featured-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-height: 230px;
-    object-fit: cover;
-    object-position: center;
-}
-
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin: 18px 0;
-}
-
-.tags span,
-.card-tag {
-    background: #EFF6FF;
+.featured-label {
     color: #2563EB;
-    padding: 6px 10px;
-    border-radius: 20px;
     font-size: 11px;
-    display: inline-block;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
-
-.watch-btn {
-    background: #2563EB;
-    color: white;
-    padding: 11px 18px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-.section-title i {
-    color: #2563EB;
-    margin-right: 7px;
-}
-
-.card-tag {
-    margin-top: 5px;
-}
-
-.category-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
-
-.category-card {
-    background: white;
-    border: 1px solid #E2E8F0;
-    border-radius: 9px;
-    padding: 22px 15px;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.category-card:hover {
-    border-color: #2563EB;
-    transform: translateY(-3px);
-}
-
-.category-card i {
-    color: #2563EB;
-    font-size: 24px;
-    margin-bottom: 12px;
-}
-
-.category-card h3 {
-    font-size: 14px;
-}
-
-
-/* HOMEPAGE MOBILE LAYOUT */
-
-@media (max-width: 900px) {
-
-    .featured-card {
-        grid-template-columns: 1fr;
-    }
-
-    .featured-image img {
-        max-height: 250px;
-    }
-
-}
-
-@media (max-width: 700px) {
-
-    .category-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero {
-        padding: 25px;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-}
-
-        /* RESPONSIVE DESIGN */
-
-        @media (max-width: 900px) {
-
-            .cards {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-
-        }
-
-        @media (max-width: 700px) {
-
-            .container {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                min-width: 0;
-            }
-
-            .main {
-                padding: 18px;
-            }
-
-            .cards {
-                grid-template-columns: 1fr;
-            }
-
-            .header {
-                padding: 14px;
-            }
-
-            .header h2 {
-                font-size: 18px;
-            }
-
-            .social-links {
-                gap: 10px;
-            }
-
-        }
-/* HIDE UNWANTED SIDEBAR MENU ITEMS */
-.sidebar .menu-hidden {
-    display: none !important;
-}
-  
 
 .featured-image {
     width: 100%;
@@ -424,14 +335,13 @@
     object-position: center;
 }
 
-
 .video-play-button {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     background: #FF0000;
-    color: white;
+    color: #FFFFFF;
     width: 65px;
     height: 46px;
     border-radius: 12px;
@@ -447,24 +357,228 @@
     transform: translate(-50%, -50%) scale(1.1);
 }
 
-/* MENU DESTINATION SECTIONS */
-.menu-destinations { margin-top: 35px; }
-.menu-placeholder { background:#fff; border:1px solid #E2E8F0; border-radius:10px; padding:25px; margin-bottom:18px; scroll-margin-top:20px; }
-.menu-placeholder h2 { color:#10243E; font-size:20px; margin-bottom:8px; }
-.menu-placeholder p { color:#64748B; line-height:1.7; font-size:14px; }
+/* =========================================
+   8. TAGS AND BUTTONS
+========================================= */
 
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 18px 0;
+}
 
-/* CATEGORY VIEW */
-.home-content { display: block; }
-.menu-destinations { display: none; }
-.menu-placeholder { display: none; }
-.menu-placeholder.category-visible { display: block; }
-
-.category-label {
+.tags span,
+.card-tag {
+    background: #EFF6FF;
     color: #2563EB;
+    padding: 6px 10px;
+    border-radius: 20px;
     font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.card-tag {
+    margin-top: 5px;
+}
+
+.watch-btn {
+    background: #2563EB;
+    color: #FFFFFF;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* =========================================
+   9. HOMEPAGE AUTOMATION CARDS
+========================================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 23px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.card i {
+    font-size: 27px;
+    color: #2563EB;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.card p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   10. CATEGORY GRID
+========================================= */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.category-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    padding: 22px 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card:hover {
+    border-color: #2563EB;
+    transform: translateY(-3px);
+}
+
+.category-card i {
+    color: #2563EB;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.category-card h3 {
+    font-size: 14px;
+}
+
+/* =========================================
+   11. HOMEPAGE SERVICE CARDS
+========================================= */
+
+.main .home-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.main .home-card {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 27px;
+    transition: all 0.3s ease;
+}
+
+.main .home-card:hover {
+    background: #FFFFFF;
+    border-color: #80B9D1;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30,64,100,0.09);
+}
+
+.main .home-card > i {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E4F1F8;
+    color: #176B91;
+    border-radius: 11px;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.main .home-card h3 {
+    color: #173B59;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.main .home-card p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   12. TECHNOLOGY SHOWCASE
+========================================= */
+
+.main .technology-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.main .technology-list span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    background: #F3F7FA;
+    border: 1px solid #E5EBF1;
+    border-radius: 9px;
+    color: #244B68;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main .technology-list span:hover {
+    background: #E6F2F8;
+    border-color: #A8CDDF;
+    transform: translateY(-3px);
+}
+
+.main .technology-list i {
+    color: #17779B;
+    font-size: 20px;
+}
+
+/* =========================================
+   13. INDUSTRY AND DEPARTMENT PAGES
+========================================= */
+
+.menu-destinations {
+    display: none;
+    margin-top: 35px;
+}
+
+.menu-placeholder {
+    display: none;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 18px;
+    scroll-margin-top: 20px;
+}
+
+.menu-placeholder.category-visible {
+    display: block;
+}
+
+.menu-placeholder h2 {
+    color: #10243E;
+    font-size: 20px;
+    margin-bottom: 8px;
 }
 
 .menu-placeholder h1 {
@@ -473,19 +587,71 @@
     margin: 8px 0 10px;
 }
 
+.menu-placeholder p {
+    color: #64748B;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.category-label {
+    color: #2563EB;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
 .category-intro {
     color: #64748B;
     max-width: 760px;
     margin-bottom: 25px;
 }
 
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+/* Show content on separate HTML pages */
+
+body > .menu-placeholder {
+    display: block;
 }
 
+main.main > .menu-placeholder {
+    display: block;
+}
+
+/* =========================================
+   14. VIDEO SECTIONS
+========================================= */
+
+.video-section {
+    margin: 30px 0;
+}
+
+.video-section h2 {
+    margin-bottom: 20px;
+    color: #10243E;
+    font-size: 21px;
+}
+
+/* Landscape videos - 3 per row */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* YouTube Shorts - 4 per row */
+
+.shorts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Common video card */
+
 .video-card {
+    min-width: 0;
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 10px;
@@ -494,249 +660,402 @@
 }
 
 .video-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
 }
 
+/* Video thumbnails */
+
 .video-thumbnail {
+    display: block;
     position: relative;
-    width: 70%;
+    width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    margin: 0 auto;
+    background: #E2E8F0;
+    margin: 0;
 }
 
 .video-thumbnail img {
+    display: block;
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
+    transition: transform 0.3s ease;
 }
 
+.video-card:hover .video-thumbnail img {
+    transform: scale(1.04);
+}
+
+/* Shorts portrait thumbnails */
+
+.shorts-grid .video-thumbnail {
+    aspect-ratio: 9 / 16;
+    max-height: 240px;
+}
+
+/* Play button */
+
+.video-thumbnail::after {
+    content: "▶";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 42px;
+    height: 42px;
+    background: rgba(0,0,0,0.75);
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.video-card:hover .video-thumbnail::after {
+    background: #2563EB;
+}
+
+/* Video information */
+
 .video-info {
-    padding: 18px;
+    padding: 13px;
 }
 
 .video-info h3 {
     color: #10243E;
-    font-size: 17px;
-    margin-bottom: 8px;
+    font-size: 15px;
+    margin-bottom: 7px;
 }
 
 .video-info p {
     color: #64748B;
     font-size: 13px;
     line-height: 1.6;
-    margin-bottom: 12px;
 }
 
+/* =========================================
+   15. AUTOMATION OPPORTUNITIES
+========================================= */
+
+.section-intro {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.opportunity-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.opportunity-card:hover {
+    border-color: #2563EB;
+    transform: translateY(-2px);
+}
+
+.opportunity-card > span {
+    color: #2563EB;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.opportunity-card h3 {
+    color: #10243E;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.opportunity-card p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   16. WORKFLOW DESIGN
+========================================= */
+
+.workflow-section {
+    margin: 35px 0;
+}
+
+.workflow-section h2,
+.automation-section h2,
+.tools-section h2 {
+    color: #10243E;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.workflow-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.workflow-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.workflow-card h3 {
+    color: #10243E;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.workflow-steps {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.workflow-steps span {
+    background: #EFF6FF;
+    color: #245B91;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.workflow-steps b {
+    color: #94A3B8;
+}
+
+/* =========================================
+   17. TECHNOLOGY LABELS
+========================================= */
+
+.tools-section {
+    margin: 35px 0;
+}
+
+.tools-section p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.tools-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.tools-list span {
+    background: #EFF6FF;
+    color: #245B91;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================
+   18. CONTACT SECTION
+========================================= */
+
+.main .contact-section {
+    background: linear-gradient(120deg, #10243E, #176B87);
+    border: none;
+    padding: 48px 35px;
+    text-align: center;
+}
+
+.main .contact-section h2 {
+    color: #FFFFFF;
+    font-size: 27px;
+}
+
+.main .contact-section > p {
+    color: #DCEAF4;
+    max-width: 680px;
+    margin: 15px auto 25px;
+}
+
+.main .contact-section .contact-button {
+    display: inline-block;
+    background: #20A875;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.main .contact-section .contact-button:hover {
+    background: #16865D;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   19. NAVIGATION SCROLLING
+========================================= */
+
+#industries-menu,
+#departments-menu {
+    scroll-margin-top: 20px;
+}
+
+/* =========================================
+   20. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image img {
+        max-height: 250px;
+    }
+
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shorts-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .main .hero {
+        padding: 40px 30px;
+    }
+
+    .main .hero h1 {
+        font-size: 34px;
+    }
+}
+
+/* =========================================
+   21. MOBILE RESPONSIVE DESIGN
+========================================= */
+
 @media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main {
+        padding: 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .header {
+        padding: 14px;
+    }
+
+    .header h2 {
+        font-size: 18px;
+    }
+
+    .social-links {
+        gap: 10px;
+    }
+
     .video-grid {
         grid-template-columns: 1fr;
     }
+
+    .shorts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .opportunity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-info {
+        padding: 12px;
+    }
+
     .menu-placeholder h1 {
         font-size: 25px;
     }
+
+    .main .hero {
+        padding: 30px 22px;
+    }
+
+    .main .hero h1 {
+        font-size: 28px;
+    }
+
+    .main .home-section {
+        padding: 22px;
+    }
+
+    .main .home-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main .technology-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .main .contact-section {
+        padding: 30px 20px;
+    }
 }
 
-
-
-
-
-```css
 /* =========================================
-   TRAVEL & TOURISM VIDEO SECTION
+   END OF AUTOMATION HUB CSS
 ========================================= */
+/* HOMEPAGE LINKS TO SIDEBAR MENU */
 
-#travel-tourism .video-grid,
-#finance-accounts .video-grid {
-    display: flex;
-    align-items: flex-start;
-    gap: 28px;
-    margin-top: 30px;
-    flex-wrap: wrap;
+.main .home-card h3 a {
+    color: #173B59;
+    text-decoration: none;
+    cursor: pointer;
 }
 
-
-/* -----------------------------------------
-   VIDEO CARD
------------------------------------------ */
-
-#travel-tourism .video-card {
-    background: #ffffff;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+.main .home-card h3 a:hover {
+    color: #2563EB;
 }
 
-
-/* Regular YouTube video */
-
-#travel-tourism .video-card-landscape {
-    width: 560px;
+#industries-menu,
+#departments-menu {
+    scroll-margin-top: 20px;
 }
-
-
-/* YouTube Short */
-
-#travel-tourism .video-card-short {
-    width: 260px;
-}
-
-
-/* -----------------------------------------
-   THUMBNAIL
------------------------------------------ */
-
-#travel-tourism .video-thumbnail {
-    position: relative;
-    overflow: hidden;
-    background: #111827;
-}
-
-
-/* Regular video = 16:9 */
-
-#travel-tourism .video-card-landscape .video-thumbnail {
-    aspect-ratio: 16 / 9;
-}
-
-
-/* Short = 9:16 */
-
-#travel-tourism .video-card-short .video-thumbnail {
-    aspect-ratio: 9 / 16;
-}
-
-
-/* Thumbnail image */
-
-#travel-tourism .video-thumbnail img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-
-    transition: transform 0.4s ease;
-}
-
-
-/* -----------------------------------------
-   PLAY BUTTON
------------------------------------------ */
-
-#travel-tourism .video-play-button {
-    position: absolute;
-
-    top: 50%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
-
-    width: 58px;
-    height: 58px;
-
-    background: rgba(0, 0, 0, 0.75);
-    color: #ffffff;
-
-    border-radius: 50%;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 20px;
-
-    transition: all 0.3s ease;
-}
-
-
-/* -----------------------------------------
-   HOVER EFFECT
------------------------------------------ */
-
-#travel-tourism .video-card:hover {
-    transform: translateY(-6px);
-
-    box-shadow:
-        0 15px 35px rgba(0, 0, 0, 0.15);
-}
-
-
-#travel-tourism .video-card:hover
-.video-thumbnail img {
-    transform: scale(1.05);
-}
-
-
-#travel-tourism .video-card:hover
-.video-play-button {
-    transform:
-        translate(-50%, -50%)
-        scale(1.1);
-}
-
-
-/* -----------------------------------------
-   VIDEO INFORMATION
------------------------------------------ */
-
-#travel-tourism .video-info {
-    padding: 18px;
-}
-
-#travel-tourism .video-info h3 {
-    margin: 8px 0 7px;
-
-    font-size: 18px;
-
-    color: #1f2937;
-}
-
-#travel-tourism .video-info p {
-    margin: 0 0 12px;
-
-    font-size: 14px;
-
-    line-height: 1.6;
-
-    color: #6b7280;
-}
-
-
-/* -----------------------------------------
-   VIDEO / SHORT LABEL
------------------------------------------ */
-
-#travel-tourism .video-info .card-tag:first-child {
-    font-size: 10px;
-
-    font-weight: 700;
-
-    letter-spacing: 1px;
-}
-
-
-/* -----------------------------------------
-   MOBILE
------------------------------------------ */
-
-@media (max-width: 768px) {
-
-    #travel-tourism .video-grid {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    #travel-tourism .video-card-landscape {
-        width: 100%;
-        max-width: 560px;
-    }
-
-    #travel-tourism .video-card-short {
-        width: 250px;
-    }
-}
-```

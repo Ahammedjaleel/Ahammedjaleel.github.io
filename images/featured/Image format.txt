@@ -1,0 +1,10 @@
+Property	Recommendation
+Width	1200 px
+Height	675 px
+Aspect ratio	16:9
+Format	JPG or WebP
+File size	Ideally 150–300 KB
+
+
+
+src="images/featured

@@ -17,10 +17,9 @@
 <body>
 
     <!-- HEADER -->
-
     <header class="header">
 
-        <div>
+        <div class="brand">
             <h2>AUTOMATION HUB</h2>
             <p>Business Automation & Digital Solutions</p>
         </div>
@@ -34,17 +33,22 @@
 
             <a href="https://www.youtube.com/@mobsanalytics" target="_blank"
                rel="noopener noreferrer" title="YouTube">
-                <i class="fa-brands fa-youtube"></i>
+                <i class="fab fa-youtube"></i>
             </a>
 
             <a href="https://www.linkedin.com/in/ahammed-jaleel-33772b5b/"
                target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                <i class="fa-brands fa-linkedin"></i>
+                <i class="fab fa-linkedin"></i>
             </a>
 
             <a href="https://www.instagram.com/mobsanalytics/"
                target="_blank" rel="noopener noreferrer" title="Instagram">
-                <i class="fa-brands fa-instagram"></i>
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61553030134532"
+               target="_blank" rel="noopener noreferrer" title="Facebook">
+                <i class="fab fa-facebook"></i>
             </a>
 
         </div>
@@ -53,22 +57,17 @@
 
 
     <!-- MAIN CONTAINER -->
-
     <div class="container">
 
-
-        <!-- SIDEBAR -->
-
+        <!-- COMMON SIDEBAR -->
         <div id="common-sidebar"></div>
 
 
-        <!-- HOME CONTENT -->
-
+        <!-- MAIN CONTENT -->
         <main class="main">
 
 
             <!-- HERO SECTION -->
-
             <section class="hero" id="home">
 
                 <span class="category-label">
@@ -93,25 +92,146 @@
                     business operations easier.
                 </p>
 
-                <button onclick="document.getElementById('featured').scrollIntoView({behavior:'smooth'})">
-                    Explore Solutions
-                    <i class="fa-solid fa-arrow-right"></i>
-                </button>
+                <div class="hero-actions">
 
-                <a href="https://wa.me/971501036721"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="contact-button">
-                    <i class="fab fa-whatsapp"></i>
-                    Discuss Your Requirements
-                </a>
+                    <a href="#featured" class="primary-button">
+                        Explore Solutions
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="https://wa.me/971501036721"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-button">
+
+                        <i class="fab fa-whatsapp"></i>
+                        Discuss Your Requirements
+
+                    </a>
+
+<a href="https://ig.me/m/mobsanalytics"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="instagram-button">
+
+    <i class="fab fa-instagram"></i>
+    Message Us on Instagram
+
+</a>
+
+
+                </div>
 
             </section>
 
 
+            <!-- FEATURED AUTOMATIONS -->
+            <section class="home-section featured-section" id="featured">
+
+                <div class="section-heading">
+
+                    <span class="section-label">FEATURED SOLUTIONS</span>
+
+                    <h2>Explore Featured Automations</h2>
+
+                    <p>
+                        Discover practical automation ideas that help
+                        businesses reduce manual work, save time and
+                        simplify daily operations.
+                    </p>
+
+                </div>
+
+
+                <div class="featured-grid">
+
+
+                    <!-- FEATURE 1: WHATSAPP AUTOMATION -->
+
+                    <a href="https://wa.me/971501036721"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="featured-card">
+
+                        <div class="featured-image">
+
+                            <img
+                                src="images/featured/whatsapp-assistant.jpg"
+                                alt="WhatsApp Business Assistant">
+
+                            <span class="featured-tag">
+                                AI AUTOMATION
+                            </span>
+
+                        </div>
+
+                        <div class="featured-content">
+
+                            <h3>WhatsApp Business Assistant</h3>
+
+                            <p>
+                                Automate customer enquiries, provide
+                                instant responses and support business
+                                operations through AI-powered WhatsApp
+                                assistance.
+                            </p>
+
+                        
+
+                        </div>
+
+                    </a>
+
+
+
+                    <!-- FEATURE 2: INVOICE AUTOMATION -->
+
+                    <a href="https://wa.me/971501036721"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="featured-card">
+
+                        <div class="featured-image">
+
+                            <img
+                                src="images/featured/invoice-automation.jpg"
+                                alt="Invoice Processing Automation">
+
+                            <span class="featured-tag">
+                                DOCUMENT AUTOMATION
+                            </span>
+
+                        </div>
+
+                        <div class="featured-content">
+
+                            <h3>Invoice Automation</h3>
+
+                            <p>
+                                Automatically read invoices, extract
+                                important information and reduce
+                                repetitive data entry in finance
+                                operations.
+                            </p>
+
+                         
+
+                        </div>
+
+                    </a>
+
+
+                </div>
+
+            </section>
+
+
+
             <!-- INTRODUCTION -->
 
-            <section class="home-section">
+            <section class="home-section introduction-section">
+
+                <span class="section-label">WHY BUSINESS AUTOMATION?</span>
 
                 <h2>Make Your Business Processes Work Smarter</h2>
 
@@ -131,9 +251,12 @@
             </section>
 
 
+
             <!-- AUTOMATION SERVICES -->
 
-            <section id="featured" class="home-section">
+            <section class="home-section">
+
+                <span class="section-label">OUR SOLUTIONS</span>
 
                 <h2>What Can We Automate?</h2>
 
@@ -142,11 +265,10 @@
                     applied across different industries and departments.
                 </p>
 
+
                 <div class="home-cards">
 
-
                     <div class="home-card">
-
                         <i class="fa-solid fa-file-invoice"></i>
 
                         <h3>Document Automation</h3>
@@ -156,12 +278,10 @@
                             information, process invoices and organize
                             business records.
                         </p>
-
                     </div>
 
 
                     <div class="home-card">
-
                         <i class="fa-solid fa-diagram-project"></i>
 
                         <h3>Workflow Automation</h3>
@@ -170,12 +290,10 @@
                             Automate business approvals, task assignments,
                             email notifications and repetitive workflows.
                         </p>
-
                     </div>
 
 
                     <div class="home-card">
-
                         <i class="fa-solid fa-robot"></i>
 
                         <h3>AI Automation</h3>
@@ -185,12 +303,10 @@
                             understand documents, process requests and
                             support business decisions.
                         </p>
-
                     </div>
 
 
                     <div class="home-card">
-
                         <i class="fa-solid fa-plug"></i>
 
                         <h3>System Integration</h3>
@@ -200,18 +316,19 @@
                             databases and online services to exchange
                             information automatically.
                         </p>
-
                     </div>
-
 
                 </div>
 
             </section>
 
 
+
             <!-- INDUSTRIES AND DEPARTMENTS -->
 
             <section class="home-section">
+
+                <span class="section-label">BUSINESS AREAS</span>
 
                 <h2>Automation Across Your Business</h2>
 
@@ -221,6 +338,7 @@
                     systems and streamlined processes.
                 </p>
 
+
                 <div class="home-cards">
 
                     <div class="home-card">
@@ -228,7 +346,7 @@
                         <i class="fa-solid fa-plane"></i>
 
                         <h3>
-                          <a href="#industries-menu">Industries</a>
+                            <a href="#industries-menu">Industries</a>
                         </h3>
 
                         <p>
@@ -243,9 +361,9 @@
 
                         <i class="fa-solid fa-building"></i>
 
-                      <h3>
-                        <a href="#departments-menu">Departments</a>
-                      </h3>
+                        <h3>
+                            <a href="#departments-menu">Departments</a>
+                        </h3>
 
                         <p>
                             Finance, HR, Sales, Operations, Procurement
@@ -259,9 +377,12 @@
             </section>
 
 
+
             <!-- TECHNOLOGIES -->
 
             <section class="home-section">
+
+                <span class="section-label">TECHNOLOGY STACK</span>
 
                 <h2>Technologies We Work With</h2>
 
@@ -271,46 +392,44 @@
                     these platforms and tools.
                 </p>
 
+
                 <div class="technology-list">
 
-                    <span>
-                        <i class="fa-solid fa-bolt"></i>
-                        Power Automate
-                    </span>
+                    <span><i class="fa-solid fa-diagram-project"></i> n8n</span>
 
-                    <span>
-                        <i class="fa-solid fa-diagram-project"></i>
-                        n8n
-                    </span>
+                    <span><i class="fa-solid fa-bolt"></i> Power Automate</span>
 
-                    <span>
-                        <i class="fa-solid fa-mobile-screen"></i>
-                        Power Apps
-                    </span>
+                    <span><i class="fa-solid fa-shapes"></i> Make.com</span>
 
-                    <span>
-                        <i class="fa-solid fa-brain"></i>
-                        AI Builder
-                    </span>
+                    <span><i class="fa-solid fa-plug"></i> Zapier</span>
 
-                    <span>
-                        <i class="fa-solid fa-shapes"></i>
-                        Make.com
-                    </span>
+                    <span><i class="fa-solid fa-brain"></i> OpenAI</span>
 
-                    <span>
-                        <i class="fa-solid fa-code"></i>
-                        APIs & Integrations
-                    </span>
+                    <span><i class="fa-solid fa-robot"></i> Claude</span>
+
+                    <span><i class="fa-solid fa-user-gear"></i> AI Agents</span>
+
+                    <span><i class="fa-solid fa-desktop"></i> Power Automate Desktop</span>
+
+                    <span><i class="fa-solid fa-mobile-screen"></i> Power Apps</span>
+
+                    <span><i class="fa-solid fa-chart-column"></i> Power BI</span>
+
+                    <span><i class="fa-solid fa-database"></i> SQL & Databases</span>
+
+                    <span><i class="fa-solid fa-code"></i> APIs & Integrations</span>
 
                 </div>
 
             </section>
 
 
+
             <!-- CALL TO ACTION -->
 
             <section class="home-section contact-section">
+
+                <span class="section-label">LET'S WORK SMARTER</span>
 
                 <h2>
                     Have a Business Process That Takes Too Much Time?
@@ -333,6 +452,15 @@
                 </a>
 
             </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="home-footer">
+                <p>
+                    © 2026 Automation Hub | Business Automation & Digital Solutions
+                </p>
+            </footer>
 
 
         </main>

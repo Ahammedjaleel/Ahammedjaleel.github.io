@@ -8,38 +8,70 @@ const sidebarHTML = `
 
     <h3>INDUSTRIES</h3>
 
-    <a href="industries/travel-tourism.html">Travel & Tourism</a>
-    <a href="industries/rent-a-car.html">Rent-a-Car</a>
-    <a href="industries/logistics.html">Logistics & Transportation</a>
-    <a href="industries/construction.html">Construction</a>
-    <a href="industries/trading.html">Trading & Distribution</a>
+<a href="industries/travel-tourism.html">
+    Travel & Tourism
+</a>
 
-    <h3>DEPARTMENTS</h3>
+<a href="industries/rent-a-car.html">
+    Car Rental, Transportation & Logistics
+</a>
 
-    <a href="departments/finance.html">Finance & Accounts</a>
-    <a href="departments/hr.html">Human Resources</a>
-    <a href="departments/sales.html">Sales & Marketing</a>
-    <a href="departments/production.html">Production</a>
-    <a href="departments/procurement.html">Supply Chain & Stock</a>
+<a href="industries/construction.html">
+    Construction & Real Estate
+</a>
 
-    <h3>AUTOMATION SOLUTIONS</h3>
+<a href="industries/trading.html">
+    Trading & Distribution
+</a>
 
-    <a href="index.html#document-automation">Document Automation</a>
-    <a href="index.html#workflow-automation">Workflow Automation</a>
-    <a href="index.html#ai-automation">AI Automation</a>
-    <a href="index.html#system-integration">System Integration</a>
-
-    <h3>AUTOMATION INSIGHTS</h3>
+<h3>BUSINESS FUNCTIONS</h3>
 
 
-    <a href="index.html#when-automate">When Should You Automate?</a>
+<a href="departments/finance.html">
+    Finance & Accounts
+</a>
+
+<a href="departments/hr.html">
+    Human Resources
+</a>
+
+<a href="departments/sales.html">
+    Sales & Marketing
+</a>
+
+<a href="departments/procurement.html">
+    Operations, Supply Chain & Production
+</a>
+
+<h3>FEATURED SOLUTIONS & ANALYTICS</h3>
+
+<a href="featuredautomation/whatsapp.html">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp Automation
+</a>
+
+  <a href="powerbi.html">
+    <i class="fa-solid fa-chart-line"></i> Power BI
+     </a>
    
-    <a href="index.html#automation-myths">Automation Myths & Misconceptions</a>
+
+<h3>RESOURCES</h3>
+
+<a href="insights/insights.html">
+    <i class="fa-solid fa-lightbulb"></i> When Should You Automate?
+</a>
+    
+   
+
+  
+
 
     <h3>CONTACT</h3>
 
-    <a href="index.html#contact">
-        <i class="fa-regular fa-envelope"></i> Contact Me
+    <a href="contact.html">
+    <i class="fa-regular fa-address-card"></i> CONNECT WITH ME
+
+
+</a>
     </a>
 
 </aside>
@@ -54,7 +86,9 @@ document.addEventListener("DOMContentLoaded", function () {
     // Detect project root
     const projectRoot =
         window.location.pathname.includes("/departments/") ||
-        window.location.pathname.includes("/industries/")
+        window.location.pathname.includes("/industries/") ||
+        window.location.pathname.includes("/featuredautomation/") ||
+        window.location.pathname.includes("/insights/")
             ? "../"
             : "";
 

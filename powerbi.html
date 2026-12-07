@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Power BI & Data Analytics | Automation Hub</title>
+
+    <!-- COMMON CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* INTRODUCTION */
+
+        .analytics-intro {
+            max-width: 850px;
+            line-height: 1.8;
+            margin: 12px 0 28px;
+            color: #475569;
+        }
+
+        /* HIGHLIGHT SECTION */
+
+        .analytics-highlight {
+            background: #edf4fc;
+            border-left: 4px solid #2463a6;
+            padding: 22px 25px;
+            border-radius: 8px;
+            margin: 25px 0 35px;
+        }
+
+        .analytics-highlight h3 {
+            color: #173e68;
+            margin-bottom: 10px;
+        }
+
+        .analytics-highlight p {
+            color: #475569;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* VALUE POINTS */
+
+        .analytics-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 25px 0 38px;
+        }
+
+        .analytics-point {
+            padding: 18px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+        }
+
+        .analytics-point i {
+            font-size: 23px;
+            color: #2463a6;
+            margin-bottom: 12px;
+        }
+
+        .analytics-point h4 {
+            color: #172b4d;
+            margin-bottom: 7px;
+            font-size: 15px;
+        }
+
+        .analytics-point p {
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* PORTFOLIO SECTION */
+
+        .portfolio-heading {
+            margin-bottom: 18px;
+        }
+
+        .portfolio-heading h2 {
+            color: #172b4d;
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+
+        .portfolio-heading p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        /* PORTFOLIO CARDS */
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            margin-top: 22px;
+        }
+
+        .portfolio-card {
+            display: flex;
+            flex-direction: column;
+            padding: 26px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(23, 43, 77, 0.10);
+        }
+
+        .portfolio-icon {
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #eaf1fb;
+            color: #1456a0;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .portfolio-card h3 {
+            color: #172b4d;
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .portfolio-card p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .portfolio-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 22px;
+        }
+
+        .portfolio-features li {
+            color: #475569;
+            font-size: 13px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .portfolio-features i {
+            color: #23835b;
+            margin-right: 8px;
+        }
+
+        .portfolio-link {
+            display: inline-block;
+            align-self: flex-start;
+            margin-top: auto;
+            padding: 12px 19px;
+            background: #1456a0;
+            color: #ffffff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .portfolio-link:hover {
+            background: #0d407b;
+        }
+
+        /* BOTTOM MESSAGE */
+
+        .analytics-bottom {
+            margin-top: 35px;
+            padding: 24px;
+            background: #edf4fc;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .analytics-bottom h3 {
+            color: #173e68;
+            margin-bottom: 10px;
+        }
+
+        .analytics-bottom p {
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 768px) {
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .analytics-points {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- COMMON HEADER -->
+
+    <header class="header">
+
+        <div>
+            <h2>AUTOMATION HUB</h2>
+            <p>Business Automation & Digital Solutions</p>
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://wa.me/971501036721"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://www.youtube.com/@mobsanalytics"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/ahammed-jaleel-33772b5b/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.instagram.com/mobsanalytics/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- COMMON SIDEBAR -->
+
+        <div id="common-sidebar"></div>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <div class="menu-placeholder" id="powerbi">
+
+                <span class="category-label">DATA ANALYSIS & BUSINESS INTELLIGENCE</span>
+
+                <h1>Power BI & Data Analytics</h1>
+
+                <p class="analytics-intro">
+
+                    Data is everywhere, but its real value comes from
+                    understanding what it tells us.
+
+                    Through data analysis and visualization, businesses
+                    can move beyond spreadsheets and raw numbers to
+                    discover patterns, identify opportunities, monitor
+                    performance and make better decisions.
+
+                    Explore my Power BI projects and practical DAX
+                    solutions developed around real-world business
+                    scenarios.
+
+                </p>
+
+
+                <!-- ANALYTICS HIGHLIGHT -->
+
+                <div class="analytics-highlight">
+
+                    <h3>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        From Raw Data to Business Insights
+                    </h3>
+
+                    <p>
+                        A good dashboard does more than display numbers.
+                        It answers important business questions.
+
+                        Why are sales declining? Which products generate
+                        the highest margins? Where are expenses increasing?
+                        Which customers are returning?
+
+                        By combining data modeling, DAX and meaningful
+                        visualization, Power BI helps turn these questions
+                        into actionable insights.
+                    </p>
+
+                </div>
+
+
+                <!-- ANALYTICS CAPABILITIES -->
+
+                <div class="analytics-points">
+
+                    <div class="analytics-point">
+
+                        <i class="fa-solid fa-database"></i>
+
+                        <h4>Data Modeling</h4>
+
+                        <p>
+                            Transform and structure data from different
+                            sources into meaningful analytical models.
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-point">
+
+                        <i class="fa-solid fa-calculator"></i>
+
+                        <h4>DAX & Business Logic</h4>
+
+                        <p>
+                            Develop calculations, KPIs and business
+                            measures to solve practical analytical problems.
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-point">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <h4>Data Visualization</h4>
+
+                        <p>
+                            Present complex information through
+                            interactive dashboards and meaningful visuals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PORTFOLIO HEADING -->
+
+                <div class="portfolio-heading">
+
+                    <span class="category-label">EXPLORE MY WORK</span>
+
+                    <h2>Power BI Projects & Learning Resources</h2>
+
+                    <p>
+                        Explore my hands-on projects and DAX practice
+                        repositories. Each focuses on practical
+                        problem-solving and applying Power BI to
+                        real business situations.
+                    </p>
+
+                </div>
+
+
+                <!-- TWO PORTFOLIO CARDS -->
+
+                <div class="portfolio-grid">
+
+
+                    <!-- CARD 1: POWER BI PROJECTS -->
+
+                    <div class="portfolio-card">
+
+                        <div class="portfolio-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+
+                        <h3>Power BI Projects Portfolio</h3>
+
+                        <p>
+                            Explore a collection of interactive Power BI
+                            dashboards developed across different business
+                            functions and industries.
+
+                            From financial performance and HR analytics
+                            to IoT sensor monitoring, inventory and
+                            logistics, these projects demonstrate how
+                            data can support better business decisions.
+                        </p>
+
+                        <ul class="portfolio-features">
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Financial & Sales Analytics
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                HR & Workforce Analytics
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Inventory & Supply Chain Analytics
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                IoT & Environmental Data Analytics
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Risk & Compliance Dashboards
+                            </li>
+
+                        </ul>
+
+                        <a class="portfolio-link"
+                           href="https://github.com/Ahammedjaleel/powerbi-projects-portfolio"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github"></i>
+                            Explore Projects
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- CARD 2: DAX PRACTICE -->
+
+                    <div class="portfolio-card">
+
+                        <div class="portfolio-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h3>DAX Practice Problems & Solutions</h3>
+
+                        <p>
+                            Learning DAX is not just about remembering
+                            functions. It is about understanding business
+                            requirements, developing logical thinking
+                            and choosing the right approach to solve
+                            analytical problems.
+
+                            This repository provides practical challenges
+                            with Power BI files and detailed solutions.
+                        </p>
+
+                        <ul class="portfolio-features">
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Customer & Product Analysis
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Running Totals & Time Intelligence
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Top N & Ranking Challenges
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                Customer Retention & Loyalty
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-check-circle"></i>
+                                DAX Solutions with Explanations
+                            </li>
+
+                        </ul>
+
+                        <a class="portfolio-link"
+                           href="https://github.com/Ahammedjaleel/dax-problems-and-solutions"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github"></i>
+                            Explore DAX Solutions
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- BOTTOM MESSAGE -->
+
+                <div class="analytics-bottom">
+
+                    <h3>
+                        Beyond Dashboards – Think with Data
+                    </h3>
+
+                    <p>
+                        The objective of data analytics is not simply
+                        to create reports. It is to understand business
+                        problems, uncover opportunities and provide
+                        information that helps people make better decisions.
+
+                        <br><br>
+
+                        <strong>
+                            Better Data. Better Insights. Better Decisions.
+                        </strong>
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- COMMON JAVASCRIPT -->
+
+    <script src="js/sidebar.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

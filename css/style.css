@@ -2009,3 +2009,51 @@ main.main > .menu-placeholder {
         overflow: hidden;
     }
 }
+
+/* FEATURED CARDS - CLICKABLE EFFECT */
+
+.featured-card {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.featured-card:hover .featured-content h3 {
+    color: #1456a0;
+}
+
+/* Keyboard accessibility */
+.featured-card:focus-visible {
+    outline: 3px solid #2463a6;
+    outline-offset: 4px;
+}
+
+/* HOME CARDS - CLICKABLE EFFECT */
+
+.home-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.home-card:hover h3 {
+    color: #1456a0;
+}
+
+.home-card:focus-visible {
+    outline: 3px solid #2463a6;
+    outline-offset: 4px;
+}

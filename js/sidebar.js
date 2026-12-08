@@ -8,94 +8,77 @@ const sidebarHTML = `
 
     <h3>INDUSTRIES</h3>
 
-<a href="industries/travel-tourism.html">
-    Travel & Tourism
-</a>
+    <a href="industries/travel-tourism.html">Travel & Tourism</a>
+    <a href="industries/rent-a-car.html">Car Rental, Transportation & Logistics</a>
+    <a href="industries/construction.html">Construction & Real Estate</a>
+    <a href="industries/trading.html">Trading & Distribution</a>
 
-<a href="industries/rent-a-car.html">
-    Car Rental, Transportation & Logistics
-</a>
+    <h3>BUSINESS FUNCTIONS</h3>
 
-<a href="industries/construction.html">
-    Construction & Real Estate
-</a>
+    <a href="departments/finance.html">Finance & Accounts</a>
+    <a href="departments/hr.html">Human Resources</a>
+    <a href="departments/sales.html">Sales & Marketing</a>
+    <a href="departments/procurement.html">Operations, Supply Chain & Production</a>
 
-<a href="industries/trading.html">
-    Trading & Distribution
-</a>
+    <h3>FEATURED SOLUTIONS & ANALYTICS</h3>
 
-<h3>BUSINESS FUNCTIONS</h3>
+    <a href="featuredautomation/whatsapp.html">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Automation
+    </a>
 
+    <a href="powerbi.html">
+        <i class="fa-solid fa-chart-line"></i> Power BI
+    </a>
 
-<a href="departments/finance.html">
-    Finance & Accounts
-</a>
+    <h3>RESOURCES</h3>
 
-<a href="departments/hr.html">
-    Human Resources
-</a>
-
-<a href="departments/sales.html">
-    Sales & Marketing
-</a>
-
-<a href="departments/procurement.html">
-    Operations, Supply Chain & Production
-</a>
-
-<h3>FEATURED SOLUTIONS & ANALYTICS</h3>
-
-<a href="featuredautomation/whatsapp.html">
-    <i class="fa-brands fa-whatsapp"></i> WhatsApp Automation
-</a>
-
-  <a href="powerbi.html">
-    <i class="fa-solid fa-chart-line"></i> Power BI
-     </a>
-   
-
-<h3>RESOURCES</h3>
-
-<a href="insights/insights.html">
-    <i class="fa-solid fa-lightbulb"></i> When Should You Automate?
-</a>
-    
-   
-
-  
-
+    <a href="insights/insights.html">
+        <i class="fa-solid fa-lightbulb"></i> When Should You Automate?
+    </a>
 
     <h3>CONTACT</h3>
 
     <a href="contact.html">
-    <i class="fa-regular fa-address-card"></i> CONNECT WITH ME
-
-
-</a>
+        <i class="fa-regular fa-address-card"></i> CONNECT WITH ME
     </a>
 
 </aside>
 `;
 
+
 document.addEventListener("DOMContentLoaded", function () {
 
+    // Find sidebar container
     const container = document.getElementById("common-sidebar");
 
-    if (!container) return;
+    if (!container) {
+        console.error("Sidebar container #common-sidebar was not found.");
+        return;
+    }
 
-    // Detect project root
-    const projectRoot =
-        window.location.pathname.includes("/departments/") ||
-        window.location.pathname.includes("/industries/") ||
-        window.location.pathname.includes("/featuredautomation/") ||
-        window.location.pathname.includes("/insights/")
-            ? "../"
-            : "";
+    // Find the page header
+    let header = document.querySelector(".header") ||
+                 document.querySelector("header");
 
-    // Insert common sidebar
+    // Create a header if the page does not have one
+    if (!header) {
+        header = document.createElement("header");
+        header.className = "header";
+        container.parentNode.insertBefore(header, container);
+    }
+
+    // Determine whether the page is inside a subfolder
+    const currentPath = window.location.pathname;
+
+    const isSubfolderPage =
+        /\/(departments|industries|featuredautomation|insights)\//.test(currentPath);
+
+    const projectRoot = isSubfolderPage ? "../" : "";
+
+    // Insert sidebar
     container.innerHTML = sidebarHTML;
 
-    // Correct sidebar links automatically
+    // Correct sidebar links
     const links = container.querySelectorAll(".sidebar a");
 
     links.forEach(function (link) {
@@ -108,83 +91,167 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-    // Create mobile menu button
-    const header = document.querySelector(".header");
 
-    if (header && !document.querySelector(".sidebar-toggle")) {
+    // Create MENU button if it does not already exist
+    let menuButton = document.querySelector(".sidebar-toggle");
 
-        const menuButton = document.createElement("button");
+    if (!menuButton) {
+
+        menuButton = document.createElement("button");
 
         menuButton.className = "sidebar-toggle";
         menuButton.type = "button";
-        menuButton.setAttribute("aria-label", "Open navigation menu");
-        menuButton.setAttribute("aria-expanded", "false");
-
-        menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
 
         header.insertBefore(menuButton, header.firstChild);
 
-        // Toggle sidebar
-        menuButton.addEventListener("click", function () {
+    }
 
-            const isOpen = document.body.classList.toggle("sidebar-open");
 
-            menuButton.setAttribute("aria-expanded", isOpen);
+    // Create overlay
+    let overlay = container.querySelector(".sidebar-overlay");
 
-            menuButton.innerHTML = isOpen
-                ? '<i class="fa-solid fa-xmark"></i>'
-                : '<i class="fa-solid fa-bars"></i>';
+    if (!overlay) {
 
-            menuButton.setAttribute(
-                "aria-label",
-                isOpen ? "Close navigation menu" : "Open navigation menu"
-            );
-
-        });
-
-        // Create background overlay
-        const overlay = document.createElement("div");
-
+        overlay = document.createElement("div");
         overlay.className = "sidebar-overlay";
 
         container.appendChild(overlay);
 
-        // Close sidebar when overlay is clicked
-        overlay.addEventListener("click", closeSidebar);
+    }
 
-        // Close sidebar when a menu item is selected
-        links.forEach(function (link) {
 
-            link.addEventListener("click", function () {
-                closeSidebar();
-            });
+    // Detect mobile screen
+    const mobileView = window.matchMedia("(max-width: 700px)");
 
-        });
 
-        // Close sidebar using Escape key
-        document.addEventListener("keydown", function (event) {
+    // Update MENU button
+    function updateButton() {
 
-            if (event.key === "Escape") {
+        const isMobile = mobileView.matches;
+
+        const isOpen = isMobile
+            ? document.body.classList.contains("sidebar-open")
+            : !document.body.classList.contains("sidebar-collapsed");
+
+        menuButton.innerHTML = isMobile && isOpen
+            ? '<i class="fa-solid fa-xmark"></i><span>CLOSE</span>'
+            : '<i class="fa-solid fa-bars"></i><span>MENU</span>';
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    }
+
+
+    // Close mobile menu
+    function closeSidebar() {
+
+        document.body.classList.remove("sidebar-open");
+
+        updateButton();
+
+    }
+
+
+    // MENU button click
+    menuButton.addEventListener("click", function () {
+
+        if (mobileView.matches) {
+
+            document.body.classList.toggle("sidebar-open");
+
+        } else {
+
+            document.body.classList.toggle("sidebar-collapsed");
+
+        }
+
+        updateButton();
+
+    });
+
+
+    // Close menu when clicking outside
+    overlay.addEventListener("click", closeSidebar);
+
+
+    // Close mobile menu after selecting a link
+    links.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            if (mobileView.matches) {
                 closeSidebar();
             }
 
         });
 
-        function closeSidebar() {
+    });
 
-            document.body.classList.remove("sidebar-open");
 
-            menuButton.setAttribute("aria-expanded", "false");
+    // Close mobile menu with Escape
+    document.addEventListener("keydown", function (event) {
 
-            menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        if (event.key === "Escape" && mobileView.matches) {
+            closeSidebar();
+        }
 
-            menuButton.setAttribute(
-                "aria-label",
-                "Open navigation menu"
-            );
+    });
+
+
+    // Reset menu when changing screen size
+    mobileView.addEventListener("change", function () {
+
+        document.body.classList.remove("sidebar-open");
+        document.body.classList.remove("sidebar-collapsed");
+
+        updateButton();
+
+    });
+
+
+    // Initial button state
+    updateButton();
+
+});
+
+function openSidebarSection(section) {
+
+    const isMobile = window.matchMedia("(max-width: 700px)").matches;
+
+    const sidebar = document.querySelector("#common-sidebar .sidebar");
+
+    if (!sidebar) return;
+
+    // Open mobile sidebar
+    if (isMobile) {
+        document.body.classList.add("sidebar-open");
+    }
+
+    // Find the relevant menu heading
+    const headings = sidebar.querySelectorAll("h3");
+
+    headings.forEach(function (heading) {
+
+        if (
+            (section === "industries" &&
+             heading.textContent.trim() === "INDUSTRIES") ||
+
+            (section === "departments" &&
+             heading.textContent.trim() === "BUSINESS FUNCTIONS")
+        ) {
+
+            heading.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
 
         }
 
-    }
+    });
 
-});
+}

@@ -16,44 +16,59 @@
 
 <body>
 
-    <!-- HEADER -->
-    <header class="header">
+   
+   
+<!-- HEADER -->
+<header class="header">
 
-        <div class="brand">
-            <h2>AUTOMATION HUB</h2>
-            <p>Business Automation & Digital Solutions</p>
-        </div>
+    <div class="brand">
+        <h2>AUTOMATION HUB</h2>
+        <p>Business Automation & Digital Solutions</p>
+    </div>
 
-        <div class="social-links">
+    <!-- MENU BUTTON -->
+    <button class="sidebar-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
 
-            <a href="https://wa.me/971501036721" target="_blank"
-               rel="noopener noreferrer" title="WhatsApp">
-                <i class="fab fa-whatsapp"></i>
-            </a>
+        <i class="fa-solid fa-bars"></i>
+        <span>MENU</span>
 
-            <a href="https://www.youtube.com/@mobsanalytics" target="_blank"
-               rel="noopener noreferrer" title="YouTube">
-                <i class="fab fa-youtube"></i>
-            </a>
+    </button>
 
-            <a href="https://www.linkedin.com/in/ahammed-jaleel-33772b5b/"
-               target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                <i class="fab fa-linkedin"></i>
-            </a>
+    <!-- SOCIAL MEDIA -->
+    <div class="social-links">
 
-            <a href="https://www.instagram.com/mobsanalytics/"
-               target="_blank" rel="noopener noreferrer" title="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
+        <a href="https://wa.me/971501036721" target="_blank"
+           rel="noopener noreferrer" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
 
-            <a href="https://www.facebook.com/profile.php?id=61553030134532"
-               target="_blank" rel="noopener noreferrer" title="Facebook">
-                <i class="fab fa-facebook"></i>
-            </a>
+        <a href="https://www.youtube.com/@mobsanalytics" target="_blank"
+           rel="noopener noreferrer" title="YouTube">
+            <i class="fab fa-youtube"></i>
+        </a>
 
-        </div>
+        <a href="https://www.linkedin.com/in/ahammed-jaleel-33772b5b/"
+           target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
 
-    </header>
+        <a href="https://www.instagram.com/mobsanalytics/"
+           target="_blank" rel="noopener noreferrer" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61553030134532"
+           target="_blank" rel="noopener noreferrer" title="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+    </div>
+
+</header>
+
 
 
     <!-- MAIN CONTAINER -->
@@ -346,12 +361,14 @@
                         <i class="fa-solid fa-plane"></i>
 
                         <h3>
-                            <a href="#industries-menu">Industries</a>
+                            <a href="#" onclick="openSidebarSection('industries'); return false;">
+    Industries
+</a>
                         </h3>
 
                         <p>
-                            Travel & Tourism, Rent-a-Car, Logistics,
-                            Construction, Trading & Distribution.
+                            Travel & Tourism, Car Rental, Transportation & Logistics,
+                            Construction & Real Estate, Trading & Distribution.
                         </p>
 
                     </div>
@@ -362,12 +379,13 @@
                         <i class="fa-solid fa-building"></i>
 
                         <h3>
-                            <a href="#departments-menu">Departments</a>
+                            <a href="#" onclick="openSidebarSection('departments'); return false;">
+    Business Functions
+</a>
                         </h3>
 
                         <p>
-                            Finance, HR, Sales, Operations, Procurement
-                            and Customer Service.
+                            Finance & Accounts, HR, Sales & Marketing,Operations, Supply Chain & Production.
                         </p>
 
                     </div>
@@ -472,17 +490,6 @@
 
     <script src="js/sidebar.js"></script>
     <script src="js/script.js"></script>
-
-
-    
-
-    <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zpal499dq8");
-</script>
 
 </body>
 </html>

@@ -1686,3 +1686,326 @@ main.main > .menu-placeholder {
     background: #A52B70;
     transform: translateY(-2px);
 }
+
+
+
+/* =========================================
+   23. UNIVERSAL MENU BUTTON & STICKY HEADER
+========================================= */
+
+/* Keep header visible while scrolling */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    min-height: 70px;
+}
+
+/* MENU button - Desktop and Mobile */
+
+.sidebar-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    background: #174A82;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 7px;
+
+    padding: 12px 18px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    flex-shrink: 0;
+
+    transition: all 0.25s ease;
+}
+
+.sidebar-toggle i {
+    font-size: 17px;
+}
+
+.sidebar-toggle:hover {
+    background: #2563EB;
+    transform: translateY(-2px);
+}
+
+.sidebar-toggle:focus-visible {
+    outline: 3px solid #7DD3FC;
+    outline-offset: 3px;
+}
+
+/* Desktop sidebar layout */
+
+#common-sidebar {
+    flex: 0 0 235px;
+    min-width: 0;
+}
+
+#common-sidebar .sidebar {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Desktop - Hide sidebar when MENU is clicked */
+
+@media (min-width: 701px) {
+
+    body.sidebar-collapsed #common-sidebar {
+        display: none;
+    }
+
+    .sidebar-overlay {
+        display: none !important;
+    }
+
+}
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        gap: 10px;
+        padding: 12px 14px;
+    }
+
+    .sidebar-toggle {
+        padding: 11px 14px;
+        font-size: 13px;
+    }
+
+    .sidebar-toggle i {
+        font-size: 17px;
+    }
+
+    .social-links {
+        margin-left: auto;
+    }
+
+    #common-sidebar {
+        flex: none;
+    }
+
+}
+/* =========================================
+   DESKTOP SIDEBAR - ALWAYS VISIBLE ON LEFT
+========================================= */
+
+@media (min-width: 701px) {
+
+    .container {
+        display: flex;
+        align-items: flex-start;
+    }
+
+    #common-sidebar {
+        display: block;
+        flex: 0 0 235px;
+        width: 235px;
+        position: sticky;
+        top: 85px;
+        align-self: flex-start;
+        height: calc(100vh - 85px);
+        z-index: 1000;
+    }
+
+    #common-sidebar .sidebar {
+        width: 235px;
+        height: 100%;
+        overflow-y: auto;
+    }
+
+    body.sidebar-collapsed #common-sidebar {
+        display: none;
+    }
+
+    /* Keep the menu button on the left side of the header */
+    .header {
+        justify-content: flex-start;
+    }
+
+    .sidebar-toggle {
+        order: -1;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .social-links {
+        margin-left: auto;
+    }
+}
+
+
+/* =========================================
+   MENU BUTTON - FULL MENU TEXT
+========================================= */
+
+.sidebar-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 95px;
+    width: auto;
+    white-space: nowrap;
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+.sidebar-toggle span {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   MOBILE MENU BUTTON FIX
+========================================= */
+
+@media (max-width: 700px) {
+
+    .sidebar-toggle {
+        display: inline-flex;
+        min-width: 88px;
+        width: auto;
+        padding: 10px 12px;
+        gap: 7px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .sidebar-toggle span {
+        display: inline-block;
+        white-space: nowrap;
+    }
+
+    #common-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+    }
+}
+
+/* Slightly smaller MENU button */
+.sidebar-toggle {
+    min-width: 82px;
+    padding: 9px 12px;
+    gap: 6px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+/* Desktop spacing */
+@media (min-width: 701px) {
+    .header {
+        gap: 16px;
+    }
+
+    .sidebar-toggle {
+        margin-right: 4px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .sidebar-toggle {
+        min-width: 82px;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+/* =========================================
+   FINAL MOBILE SIDEBAR FIX
+========================================= */
+
+@media (max-width: 700px) {
+
+    /* Sidebar container */
+    #common-sidebar {
+        position: static;
+        display: block;
+        width: 0;
+        height: 0;
+        flex: none;
+    }
+
+    /* Mobile sidebar */
+    #common-sidebar .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+
+        width: 280px;
+        min-width: 280px;
+        height: 100vh;
+        height: 100dvh;
+
+        overflow-y: auto;
+
+        z-index: 1201;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    /* Open sidebar */
+    body.sidebar-open #common-sidebar .sidebar {
+        transform: translateX(0);
+    }
+
+    /* Overlay */
+    #common-sidebar .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+
+        display: block;
+
+        background: rgba(0,0,0,0.45);
+
+        opacity: 0;
+        visibility: hidden;
+
+        z-index: 1200;
+
+        transition: opacity 0.3s ease,
+                    visibility 0.3s ease;
+    }
+
+    body.sidebar-open #common-sidebar .sidebar-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Keep header above normal page content */
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 1100;
+    }
+
+    /* Main content remains visible */
+    .main {
+        width: 100%;
+    }
+
+    /* Prevent background scrolling */
+    body.sidebar-open {
+        overflow: hidden;
+    }
+}

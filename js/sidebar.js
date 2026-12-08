@@ -238,11 +238,20 @@ function openSidebarSection(section) {
     headings.forEach(function (heading) {
 
         if (
-            (section === "industries" &&
-             heading.textContent.trim() === "INDUSTRIES") ||
+            section === "industries" &&
+            heading.textContent.trim() === "INDUSTRIES"
+        ) {
 
-            (section === "departments" &&
-             heading.textContent.trim() === "BUSINESS FUNCTIONS")
+            heading.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }
+
+        if (
+            section === "departments" &&
+            heading.textContent.trim() === "BUSINESS FUNCTIONS"
         ) {
 
             heading.scrollIntoView({

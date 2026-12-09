@@ -39,7 +39,7 @@ const sidebarHTML = `
     <h3>CONTACT</h3>
 
     <a href="contact.html">
-        <i class="fa-regular fa-address-card"></i> CONNECT WITH ME
+        <i class="fa-regular fa-address-card"></i> About Me & Contact
     </a>
 
 </aside>
